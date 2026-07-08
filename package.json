@@ -1,0 +1,44 @@
+{
+  "name": "website",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "node --import tsx --test \"src/**/*.test.ts\"",
+    "import:loop-gallery": "node scripts/import-loop-gallery.mjs",
+    "import:archeology-gallery": "node scripts/import-archeology-gallery.mjs",
+    "prepare:the-loop-assets": "node scripts/prepare-the-loop-assets.mjs",
+    "sync:revit-flipbook": "node scripts/sync-revit-flipbook.mjs",
+    "sync:revit-dd-flipbook": "node scripts/sync-revit-dd-flipbook.mjs",
+    "sync:portfolio-flipbook": "node scripts/sync-portfolio-flipbook.mjs",
+    "optimize:loop-model": "node scripts/optimize-loop-model.mjs"
+  },
+  "dependencies": {
+    "next": "16.2.3",
+    "pdf-to-img": "^6.2.0",
+    "pdfjs-dist": "^6.0.227",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "react-pageflip": "^2.0.3",
+    "three": "^0.185.1"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.4.1",
+    "@gltf-transform/functions": "^4.4.1",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/three": "^0.185.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.3",
+    "meshoptimizer": "^1.2.0",
+    "obj2gltf": "^3.2.0",
+    "tailwindcss": "^4",
+    "tsx": "^4.20.6",
+    "typescript": "^5"
+  }
+}
